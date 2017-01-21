@@ -26,7 +26,7 @@ sudo -H pip install virtualenv
 ```
 sudo pip install virtualenvwrapper
 ```
-## ## 在OSX 10.11中若提示如下类似错误
+##在OSX 10.11中若提示如下类似错误
 
 ```
 Installing collected packages: six
@@ -97,3 +97,7 @@ deactivate
 rmvirtualenv
 ```
 
+#参考
+
+[http://www.jianshu.com/p/0921fd4d4bca](http://www.jianshu.com/p/0921fd4d4bca)
+[http://www.thinksaas.cn/topics/0/595/595216.html](http://www.thinksaas.cn/topics/0/595/595216.html)
