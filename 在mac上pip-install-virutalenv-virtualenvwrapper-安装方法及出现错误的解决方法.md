@@ -62,9 +62,33 @@ sudo pip install --no-deps stevedore
 sudo pip install --no-deps virtualenvwrapper
 ```
 
-#4.初始化
+#4.初始化配置
+
+## 修改.bash_profile
 ```
-source /usr/local/bin/virtualenvwrapper.sh
+1. 启动终端Terminal
+
+2. 进入当前用户的home目录
+
+    输入cd ~
+
+3. 创建.bash_profile
+
+    输入touch .bash_profile
+
+4. 编辑.bash_profile文件
+
+    输入open -e .bash_profile
+
+5. 保存文件，关闭.bash_profile
+
+6. 更新刚配置的环境变量
+
+    输入source .bash_profile
+```
+
+## 修改.bash_profile时候填写的内容
+```
 export WORKON_HOME=$HOME/.virtualenvs
 export PROJECT_HOME=$HOME/Devel
 source /usr/local/bin/virtualenvwrapper.sh
