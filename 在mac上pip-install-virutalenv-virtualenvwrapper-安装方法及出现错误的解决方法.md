@@ -1,0 +1,99 @@
+#1. 安装pip
+
+```
+sudo easy_install pip
+```
+
+#2. 安装virtualenv
+
+
+```
+sudo pip install virtualenv
+```
+
+## ## 在OSX 10.11中若提示如下类似错误
+
+```
+The directory '/Users/yang/Library/Caches/pip/http' or its parent directory is not owned by the current user and the cache has been disabled. Please check the permissions and owner of that directory. If executing pip with sudo, you may want sudo's -H flag.
+The directory '/Users/yang/Library/Caches/pip' or its parent directory is not owned by the current user and caching wheels has been disabled. check the permissions and owner of that directory. If executing pip with sudo, you may want sudo's -H flag.
+```
+
+执行
+```
+sudo -H pip install virtualenv
+```
+#3.安装virtualenvwrapper
+```
+sudo pip install virtualenvwrapper
+```
+## ## 在OSX 10.11中若提示如下类似错误
+
+```
+Installing collected packages: six
+  Found existing installation: six 1.4.1
+    DEPRECATION: Uninstalling a distutils installed project (six) has been deprecated and will be removed in a future version. This is due to the fact that uninstalling a distutils project will only partially uninstall the project.
+    Uninstalling six-1.4.1:
+Exception:
+Traceback (most recent call last):
+  File "/Library/Python/2.7/site-packages/pip-8.1.2-py2.7.egg/pip/basecommand.py", line 215, in main
+    status = self.run(options, args)
+  File "/Library/Python/2.7/site-packages/pip-8.1.2-py2.7.egg/pip/commands/install.py", line 317, in run
+    prefix=options.prefix_path,
+  File "/Library/Python/2.7/site-packages/pip-8.1.2-py2.7.egg/pip/req/req_set.py", line 736, in install
+    requirement.uninstall(auto_confirm=True)
+  File "/Library/Python/2.7/site-packages/pip-8.1.2-py2.7.egg/pip/req/req_install.py", line 742, in uninstall
+    paths_to_remove.remove(auto_confirm)
+  File "/Library/Python/2.7/site-packages/pip-8.1.2-py2.7.egg/pip/req/req_uninstall.py", line 115, in remove
+    renames(path, new_path)
+  File "/Library/Python/2.7/site-packages/pip-8.1.2-py2.7.egg/pip/utils/__init__.py", line 267, in renames
+    shutil.move(old, new)
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/shutil.py", line 302, in move
+    copy2(src, real_dst)
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/shutil.py", line 131, in copy2
+    copystat(src, dst)
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/shutil.py", line 103, in copystat
+    os.chflags(dst, st.st_flags)
+OSError: [Errno 1] Operation not permitted: '/tmp/pip-vyEme3-uninstall/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/six-1.4.1-py2.7.egg-info'
+```
+#则执行
+```
+sudo pip install pbr
+sudo pip install --no-deps stevedore
+sudo pip install --no-deps virtualenvwrapper
+```
+
+#4.初始化
+```
+source /usr/local/bin/virtualenvwrapper.sh
+export WORKON_HOME=$HOME/.virtualenvs
+export PROJECT_HOME=$HOME/Devel
+source /usr/local/bin/virtualenvwrapper.sh
+```
+
+#5.列出已有环境
+```
+workon
+```
+
+#6.创建环境
+```
+mkvirtualenv  temp1
+mkvirtualenv  temp1
+```
+
+#7.切换或进入环境
+```
+workon temp1
+workon temp2
+```
+
+#8.退出环境
+```
+deactivate
+```
+
+#9.删除环境
+```
+rmvirtualenv
+```
+
