@@ -75,5 +75,21 @@ sudo pip install lxml --upgrade
 pip install mysql-python
 ````
 
+## Command 'collectstatic' skipped
+
+Error fetching command ‘collectstatic’
+运行manage.py任务时出现如下报错，并未发现影响到使用
+
+`
+Error fetching command 'collectstatic': You're using the staticfiles app without having set the STATIC_ROOT setting to a filesystem path.
+2
+Command 'collectstatic' skipped
+`
+
+在settings.py中添加
+`
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+`
+
 参考：
 1.http://www.w2bc.com/article/155767
