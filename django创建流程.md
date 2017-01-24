@@ -12,4 +12,9 @@ pip install pillow  //安装image 的相关插件
 ````
 startapp appneme
 ````
+### 
+在setting 里注册 app
+````
+INSTALLED_APPS = [ 下面注册
+````
 
