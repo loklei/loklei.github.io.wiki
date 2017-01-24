@@ -17,4 +17,8 @@ startapp appneme
 ````
 INSTALLED_APPS = [ 下面注册
 ````
-
+### pycharm > tools >run manage.py task
+````
+### 创建数据库
+makemigrations
+````
