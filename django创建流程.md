@@ -1,5 +1,12 @@
+### 终端
+````
+mkvirtualenv mxonline    //创建新虚拟环境
+pip install django==1.9  //1.9是版本
+pip install mysql-python  //安装mysql 驱动
+pip install pillow  //安装image 的相关插件
+````
 
-### tools >run manage.py task
+### pycharm > tools >run manage.py task
 
 ### 创建app
 ````
