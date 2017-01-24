@@ -89,9 +89,14 @@ sudo pip install --no-deps virtualenvwrapper
 
 ## 修改.bash_profile时候填写的内容
 ```
+//下面三个是 virtualenvwrapper 的设置
 export WORKON_HOME=$HOME/.virtualenvs
 export PROJECT_HOME=$HOME/Devel
 source /usr/local/bin/virtualenvwrapper.sh
+
+//下面这两个是 mysql 快捷路径的设置
+alias mysql=/usr/local/mysql/bin/mysql
+alias mysqladmin=/usr/local/mysql/bin/mysqladmin
 ```
 
 #5.列出已有环境
