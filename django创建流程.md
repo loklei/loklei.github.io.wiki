@@ -50,3 +50,24 @@ python package > apps
 import sys
 sys.path.insert(0, os.path.join(BASE_DIR,'apps'))
 ````
+### setting.py 修改 中文
+````
+LANGUAGE_CODE = 'zh-hans'
+
+TIME_ZONE = 'Asia/Shanghai'
+
+USE_I18N = True
+
+USE_L10N = True
+
+USE_TZ = False
+````
+### apps > users > models.py 增加，后即可将users注册到admin后台
+````
+from .models import UserProfile
+
+class UserProfileAdmin(admin.ModelAdmin):
+    pass
+
+admin.site.register(UserProfile,UserProfileAdmin)
+````
