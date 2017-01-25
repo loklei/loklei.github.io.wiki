@@ -1,3 +1,11 @@
+```
+python 2.7
+django 1.9
+mysql 5.6
+pycharm 2016.3.2
+navicat 
+```
+
 ###1. 安装pip
 
 ```
