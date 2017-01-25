@@ -106,10 +106,37 @@ urlpatterns = [
 pip uninstall xadmin
 ````
 
-###
+### 注册 app 进 xadmin
+在要住的的目录下，增加adminx.py文件，对照models.py，如下代码
 ````
 
+import xadmin
+
+from .models import EmailverifyRecord, Banner
+
+# list_display用来控制显示列的顺序和内容，搜索设置,注意time不能搜索，只能用list_filter方法
+class EmailVerifyRecordAdmin(object):
+     list_display = ['send_type','email','code','send_time']
+     search_fields = ['send_type','email','code']
+     list_filter = ['send_type','email','code','send_time']
+
+class BannerAdmin(object):
+     list_display = ['title', 'image', 'url', 'idnex','add_time']
+     search_fields = ['title', 'image', 'url', 'idnex']
+     list_filter = ['title', 'image', 'url', 'idnex','add_time']
+
+xadmin.site.register(EmailverifyRecord, EmailVerifyRecordAdmin)
+xadmin.site.register(Banner, BannerAdmin)
+
 ````
+在setting里增加如下代码，并先后 makemigrations xadmin > migrate xadmin
+###
+````
+sys.path.insert(0, os.path.join(BASE_DIR,'extra_apps'))
+````
+
+
+
 
 ###
 ````
