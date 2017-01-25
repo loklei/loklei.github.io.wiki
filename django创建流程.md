@@ -101,6 +101,11 @@ urlpatterns = [
 ]
 ````
 
+### 卸载pip uninstall xadmin
+````
+pip uninstall xadmin
+````
+
 ###
 ````
 
