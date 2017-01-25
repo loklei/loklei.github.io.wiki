@@ -71,3 +71,42 @@ class UserProfileAdmin(admin.ModelAdmin):
 
 admin.site.register(UserProfile,UserProfileAdmin)
 ````
+### xadmin workon in your project 
+````
+pip install xadmin
+````
+### setting.py 注册 
+````
+'xadmin',
+'crispy_forms' //注意是下划线
+````
+### 启动
+````
+makemigrations
+migrate
+````
+### github下载最新xadmin
+````
+将admin 文件夹替换掉
+根目录创建 extra_apps
+移动xadmin到该目录下
+对话框的 search for references , open moved files in editor 去掉勾
+在 extra_apps 的package上右键选择 mark directory as > sources root
+````
+###修改urls.py
+````
+import  xadmin
+urlpatterns = [
+    url(r'^xadmin/', xadmin.site.urls),
+]
+````
+
+###
+````
+
+````
+
+###
+````
+
+````
