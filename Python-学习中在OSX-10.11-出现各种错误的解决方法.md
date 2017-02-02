@@ -267,7 +267,7 @@ STATICFILES_DIRS = [
     os.path.join(BASE_DIR,'static')
 ]
 STATIC_ROOT = os.path.join(BASE_DIR, 'static')  
-//这行在 将 app  换到apps 路径下后要注释掉，否则会发生 admin无css样式的问题
+//这行在 将 app  换到apps 路径下后要注释掉，否则会发生 admin无css样式的问题,注释后，会出现Command 'collectstatic' skipped 等的错误，可以不用理会
 ````
 ###参考
 
